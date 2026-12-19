@@ -1,0 +1,19 @@
+[
+  {
+    "name": "format only (minified + brotli)",
+    "path": "dist/index.js",
+    "import": "{ format }",
+    "limit": "1.3 kB"
+  },
+  {
+    "name": "format + parse (minified + brotli)",
+    "path": "dist/index.js",
+    "import": "{ format, parse }",
+    "limit": "3.2 kB"
+  },
+  {
+    "name": "full engine (minified + brotli)",
+    "path": "dist/index.js",
+    "limit": "6.8 kB"
+  }
+]

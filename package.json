@@ -1,6 +1,6 @@
 {
   "name": "datelet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tiny Intl-native date engine: format and parse in any locale without locale bundles, civil-date arithmetic, relative time, ISO weeks, presets and range constraints — zero dependencies.",
   "keywords": [
     "date",

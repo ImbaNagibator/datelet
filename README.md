@@ -262,6 +262,8 @@ pnpm run size    # bundle size budgets
 ```
 
 Please run `pnpm lint`, `pnpm typecheck` and `pnpm format:check` before opening a pull request.
+User-facing changes need a changeset (`pnpm changeset`); merging to `main` versions the package and
+publishes it to npm automatically.
 
 ## License
 

@@ -69,10 +69,13 @@
     "check:package": "publint && attw --pack .",
     "size": "size-limit",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "changeset": "changeset",
+    "version-packages": "changeset version"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.6",
+    "@changesets/cli": "^2.31.1",
     "@eslint/js": "^9.39.5",
     "@size-limit/preset-small-lib": "^14.3.0",
     "@types/node": "^22.20.8",
